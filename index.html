@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dez pontos para 2027 | Inconvencional</title>
+<meta name="description" content="Você dá o palpite, o dado responde. Um conteúdo interativo da Inconvencional sobre consumo, IA, saúde e cultura em 2027.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<link rel="canonical" href="https://2027.inconvencional.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Inconvencional">
+<meta property="og:title" content="Dez pontos de 2027 que não são óbvios">
+<meta property="og:description" content="Você dá o palpite, o dado responde. Um conteúdo interativo da Inconvencional sobre consumo, IA, saúde e cultura em 2027.">
+<meta property="og:url" content="https://2027.inconvencional.com.br/">
+<meta property="og:image" content="https://2027.inconvencional.com.br/capa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--roxo:#8e6cf2;--lima:#a8e61d;--lilas:#ece6ff;--preto:#000;--branco:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:52px;scroll-behavior:smooth}
+body{margin:0;background:var(--preto);color:var(--branco);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;font-variant-numeric:lining-nums;overflow-x:clip;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:Syne,system-ui,sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.02em}
+p{margin:0}ul{list-style:none;margin:0;padding:0}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+[hidden]{display:none!important}
+.roxo{--bg:var(--roxo);--fg:#000;--ac:var(--lima);--tr:#0002}
+.lima{--bg:var(--lima);--fg:#000;--ac:var(--roxo);--tr:#0002}
+.lilas{--bg:var(--lilas);--fg:#000;--ac:var(--roxo);--tr:#0001}
+.preto{--bg:#000;--fg:#fff;--ac:var(--lima);--tr:#fff3}
+.campo{background:var(--bg);color:var(--fg);padding:clamp(56px,9vw,104px) max(5vw,20px)}
+.in{max-width:1120px;margin:0 auto}
+.go{min-height:54px;padding:12px 26px;border:0;border-radius:999px;background:var(--fg);color:var(--bg);font-weight:700;font-size:17px}
+.go:disabled{opacity:.35;cursor:default}
+.li{min-height:44px;padding:8px 4px;border:0;background:none;text-decoration:underline;text-underline-offset:4px;font-size:15px}
+:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:#000;color:#fff}
+.top button{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;width:100%;height:46px;padding:0 max(5vw,20px);border:0;background:none;text-align:left}
+.top b{font-family:Syne;font-weight:700;font-size:15px}
+.seg{display:flex;gap:4px;max-width:420px;width:100%;justify-self:end}
+.seg i{flex:1;height:5px;border-radius:3px;background:#fff4;transition:background .3s}
+.seg i.ok{background:var(--lima)}
+.top span{font-size:14px}
+.top :focus-visible{outline-offset:-4px;outline-color:var(--lima)}
+</style>
+<header class="top"><button id="abre" aria-haspopup="dialog"><b>inconvencional</b><div class="seg" id="seg" aria-hidden="true"></div><span id="conta">0 de 10</span></button></header>
+
+<style>
+.hero{padding-top:14px;padding-bottom:36px;min-height:calc(100svh - 46px);display:grid;align-items:center;transition:background .7s}
+.hero .in{display:grid;gap:20px;width:100%}
+.ano{display:grid;grid-template-columns:1fr 1fr;gap:6px;user-select:none;-webkit-user-select:none;font-family:Syne,sans-serif;font-weight:800;line-height:1;font-variant-numeric:lining-nums;--h:min(43vw,27svh);--f:min(43vw,30svh);height:calc(var(--h)*2 + 6px)}
+.ano>*{height:var(--h);overflow:hidden;display:grid;place-items:center;font-size:var(--f);border-radius:14px;background:#0000001f}
+.ano .n2{background:#000;color:var(--lima);border-radius:999px}
+.ano .n0{border-radius:999px;background:var(--lilas)}
+.ano .n3{border-radius:14px;background:var(--lilas)}
+.roda{position:relative;border:0;padding:0;background:#000!important;color:#fff;touch-action:none;cursor:grab;display:block!important}
+.roda div{position:absolute;inset:0 0 auto;transform:translateY(calc(var(--h)*-.42));transition:transform .7s cubic-bezier(.3,1.5,.5,1),color .4s;animation:ch 2.6s ease-in-out infinite}
+.roda.pega div{transition:none;animation:none}
+.roda span{display:grid;place-items:center;height:var(--h)}
+@keyframes ch{0%,60%,100%{translate:0 0}75%{translate:0 -9%}}
+.virou .roda div{transform:translateY(calc(var(--h)*-1));animation:none;color:var(--lima)}
+.hero h1{font-size:clamp(33px,8.6vw,60px)}
+.hero p{font-size:17px;max-width:46ch;margin-top:12px}
+.hero .cta{margin-top:20px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}
+@media(min-width:900px){.hero .in{grid-template-columns:1fr 1fr;align-items:center;gap:56px}.ano{--h:min(20vw,38svh);--f:min(20vw,38svh)}.hero h1{font-size:clamp(40px,4.8vw,64px)}.ano{order:2}}
+</style>
+<section class="campo roxo hero" id="inicio"><div class="in">
+<div class="ano" id="ano" aria-label="2027"><div class="n2" aria-hidden="true">2</div><div class="n0" aria-hidden="true">0</div><div class="n3" aria-hidden="true">2</div><button class="roda" id="roda" aria-label="Virar o ano para 2027"><div aria-hidden="true"><span>6</span><span>7</span></div></button></div>
+<div>
+<h1>Dez pontos de 2027 que não são óbvios</h1>
+<p>Cruzamos sete estudos de mercado e ficamos com o que vale a sua atenção. Você dá o palpite, o dado responde.</p>
+<div class="cta"><button class="go" id="virar">Virar o ano</button><button class="li" id="todas0">Só quero ler</button></div>
+</div>
+</div></section>
+
+<style>
+.pt{overflow:clip}.pt .in{display:grid;gap:28px}
+.pt h2{font-size:clamp(30px,7.6vw,52px)}
+.pt .como{margin-top:12px;font-size:17px;max-width:44ch}
+.jogo{display:grid;gap:18px;justify-items:start}
+.jogo>*{max-width:100%}
+.acao{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center}
+.open .pula{display:none}
+.res{display:grid;gap:26px;border-top:3px solid var(--fg);padding-top:24px;scroll-margin-top:64px}
+.res h3{font-size:clamp(26px,6.4vw,42px)}
+.veredito{font-weight:600;font-size:17px;margin-bottom:10px}
+.dados{display:grid;gap:18px;align-content:start}
+.bar{display:grid;gap:14px}
+.bar li{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:end;font-size:16px;line-height:1.3}
+.bar b{font-family:Syne;font-size:26px;font-weight:700;line-height:1}
+.bar li::after{content:"";grid-column:1/-1;height:14px;border-radius:7px;background:linear-gradient(var(--c,var(--fg)) 0 0) 0/calc(var(--v)*1%) 100% no-repeat,var(--tr)}
+.bar .hi{--c:var(--ac)}
+.bet{display:grid;gap:18px;align-content:start}
+.bet h4{font:700 16px/1.3 "Instrument Sans",sans-serif;margin:0 0 4px}
+.bet .ap{font-size:20px;line-height:1.4;font-weight:500;text-wrap:pretty}
+.leva{min-height:50px;padding:10px 20px;border:2px solid var(--fg);border-radius:999px;background:none;font-weight:700;justify-self:start}
+.leva[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+.src{font-size:13px;line-height:1.45;opacity:.82;max-width:70ch}
+@media(min-width:900px){.pt .in{grid-template-columns:1fr 1fr;gap:44px 64px;align-items:center}.res{grid-column:1/-1;grid-template-columns:1fr 1fr;gap:32px 64px}.res>.cab,.res>.src{grid-column:1/-1}}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:48px;margin:0;background:none;touch-action:pan-y;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:10px;border-radius:5px;background:linear-gradient(var(--fg) 0 0) 0/var(--p,50%) 100% no-repeat,var(--tr)}
+input[type=range]::-moz-range-track{height:10px;border-radius:5px;background:var(--tr)}
+input[type=range]::-moz-range-progress{height:10px;border-radius:5px;background:var(--fg)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:40px;height:40px;margin-top:-15px;border-radius:50%;background:var(--ac);border:4px solid var(--fg)}
+input[type=range]::-moz-range-thumb{width:32px;height:32px;border-radius:50%;background:var(--ac);border:4px solid var(--fg)}
+.troca{display:inline-flex;flex-wrap:wrap;gap:6px}
+.troca button{min-height:46px;padding:8px 18px;border:2px solid var(--fg);border-radius:999px;background:none;font-weight:600}
+.troca button[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+.num{font-family:Syne;font-weight:800;font-size:56px;line-height:1;font-variant-numeric:lining-nums tabular-nums}
+</style>
+
+<!-- 1 bolso -->
+<style>
+.cem{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;width:min(100%,380px)}
+.cem i{aspect-ratio:1;border-radius:50%;background:var(--tr);transition:background .25s,transform .25s}
+.cem i.on{background:var(--fg)}.cem.real i.on{background:var(--ac)}
+.pal{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;width:min(100%,460px)}
+</style>
+<section class="campo pt lilas" id="bolso"><div class="in">
+<div><h2>De cada 100 brasileiros, quantos dizem que a própria vida econômica vai bem?</h2><p class="como">Arraste até o seu palpite.</p></div>
+<div class="jogo">
+<div class="cem" id="cem" aria-hidden="true"></div>
+<div class="pal"><span class="num" id="b-n">30</span><input type="range" id="b-r" min="0" max="100" value="30" aria-label="Quantos em cada 100"></div>
+<div class="troca" id="b-t" hidden><button data-v="49" aria-pressed="true">A própria vida</button><button data-v="25" aria-pressed="false">O país</button></div>
+<div class="acao pula"><button class="go" id="b-ok">Dar o palpite</button><button class="li ver">Ver a resposta</button></div>
+</div>
+<div class="res" hidden>
+<div class="cab"><p class="veredito"></p><h3>49 dizem que a própria vida vai bem. Do país, só 25 dizem o mesmo.</h3></div>
+<div class="dados"><ul class="bar">
+<li class="hi" style="--v:49">Avaliam bem a própria situação econômica<b>49%</b></li>
+<li style="--v:25">Avaliam bem a situação econômica do país<b>25%</b></li>
+<li style="--v:50">Veem inflação entre os grandes problemas do país (eram 66% no início de 2022)<b>50%</b></li>
+</ul></div>
+<div class="bet"><div><h4>Nossa aposta</h4><p class="ap">O brasileiro entra em 2027 desconfiado do país e confiante em si. Falar só de crise é errar o endereço da conversa.</p></div>
+<div><h4>O que fazer com isso</h4><p>Troque o otimismo nacional por avanço pessoal: um plano, um passo, uma conquista com nome e sobrenome.</p></div><button class="leva" aria-pressed="false"></button></div>
+<p class="src">Brasil. Statista Consumer Insights, novembro de 2026, 12.064 entrevistas (9.080 na pergunta sobre inflação). Soma de "muito positiva" e "positiva".</p>
+</div></div></section>
+
+<!-- 2 ia -->
+<style>
+#cara{width:min(100%,300px);height:auto;display:block}
+</style>
+<section class="campo pt preto" id="ia"><div class="in">
+<div><h2>Que cara o brasileiro faz para uma resposta da IA?</h2><p class="como">Mexa na cara até chegar na porcentagem que confia no que a IA diz.</p></div>
+<div class="jogo">
+<svg id="cara" viewBox="0 0 300 300" role="img" aria-label="Rosto que muda conforme o palpite"><circle id="c-f" cx="150" cy="150" r="146" fill="#8e6cf2"/><g fill="#000"><ellipse id="c-e" cx="104" cy="126" rx="17" ry="24"/><ellipse id="c-d" cx="196" cy="126" rx="17" ry="24"/></g><g fill="none" stroke="#000" stroke-width="13" stroke-linecap="round"><path id="c-s1"/><path id="c-s2"/><path id="c-b"/></g></svg>
+<div class="pal"><span class="num" id="i-n">40</span><input type="range" id="i-r" min="0" max="100" value="40" aria-label="Porcentagem que confia"></div>
+<div class="troca" id="i-t" hidden><button data-v="75" aria-pressed="true">Brasil</button><button data-v="8" aria-pressed="false">Geração Z nos EUA</button></div>
+<div class="acao pula"><button class="go" id="i-ok">Dar o palpite</button><button class="li ver">Ver a resposta</button></div>
+</div>
+<div class="res" hidden>
+<div class="cab"><p class="veredito"></p><h3>75% dos brasileiros confiam. Nos EUA, a Geração Z está ficando com raiva.</h3></div>
+<div class="dados">
+<ul class="bar" id="i-br"><li class="hi" style="--v:75">Confiam na informação da IA<b>75%</b></li><li style="--v:52">Sentem curiosidade<b>52%</b></li><li style="--v:16">Sentem preocupação<b>16%</b></li></ul>
+<ul class="bar" id="i-us" hidden><li style="--v:36">Animados com a IA em 2025<b>36%</b></li><li style="--v:22">Animados com a IA em 2026<b>22%</b></li><li class="hi" style="--v:31">Com raiva da IA em 2026 (eram 22%)<b>31%</b></li></ul>
+<p>No Brasil o ChatGPT já encosta no Google: 75% usaram um e 79% o outro nas quatro semanas anteriores à pesquisa.</p></div>
+<div class="bet"><div><h4>Nossa aposta</h4><p class="ap">Quem importar o medo de fora vai falar com um público que não é o daqui. A IA virou vitrine antes de virar polêmica.</p></div>
+<div><h4>O que fazer com isso</h4><p>Pergunte ao ChatGPT sobre a sua categoria e veja se a sua marca aparece. 33% dos brasileiros já buscam informação de produto em ferramentas de IA.</p></div><button class="leva" aria-pressed="false"></button></div>
+<p class="src">Brasil: Statista Consumer Insights, novembro de 2026, 1.296 entrevistas (433 na pergunta sobre buscadores). Estados Unidos: Gallup, em Consumer Trends 2027. As perguntas são diferentes: vale como contraste, não como ranking.</p>
+</div></div></section>
+
+<!-- 3 carrinho -->
+<style>
+.esc{display:grid;gap:8px;width:min(100%,480px)}
+.esc button{position:relative;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;min-height:54px;padding:8px 18px;border:0;border-radius:14px;background:var(--tr);text-align:left;font-weight:600;overflow:hidden;isolation:isolate}
+.esc button::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--lilas);transform-origin:left;transform:scaleX(0);transition:transform .45s}
+.esc button.on::before{transform:scaleX(1)}
+.open .esc button::before{background:var(--lilas);transform:scaleX(calc(var(--v)/100))}
+.esc b{font-family:Syne;font-size:22px;opacity:0}.open .esc b{opacity:1}
+.esc button.fim{box-shadow:inset 0 0 0 3px #000}
+.esc small{font-size:14px;font-weight:600;display:none}.esc .fim small{display:block}
+</style>
+<section class="campo pt roxo" id="carrinho"><div class="in">
+<div><h2>Até onde você deixa a IA ir na sua compra?</h2><p class="como">Toque na última etapa que você entregaria.</p></div>
+<div class="jogo">
+<div class="esc" id="esc"></div>
+<div class="acao pula"><button class="go" id="k-ok" disabled>Parar aqui</button><button class="li ver">Ver a resposta</button></div>
+</div>
+<div class="res" hidden>
+<div class="cab"><p class="veredito"></p><h3>Na Europa, 63% usam a IA para comparar. Para comprar de novo, só 21%.</h3></div>
+<div class="dados"><ul class="bar">
+<li class="hi" style="--v:42">Millennials nos EUA que deixariam um agente gastar até US$ 250, se pudessem devolver em sete dias<b>42%</b></li>
+<li style="--v:47">Brasileiros que usam IA para pesquisar compras<b>47%</b></li>
+<li style="--v:55">Brasileiros que gostam de usar IA em tarefas do dia a dia<b>55%</b></li>
+</ul><p>No Natal de 2026, comparar preço puxou o uso de IA nas compras nos EUA, no Reino Unido e na Alemanha. Mesmo assim, 35% dos britânicos nem se imaginam usando.</p></div>
+<div class="bet"><div><h4>Nossa aposta</h4><p class="ap">A IA já senta no banco do passageiro. Em 2027 ela só pega o volante de quem der freio: limite de valor, confirmação e devolução fácil.</p></div>
+<div><h4>O que fazer com isso</h4><p>Ofereça o controle antes da autonomia. E deixe preço, estoque e política de troca legíveis para as máquinas que vão comparar você.</p></div><button class="leva" aria-pressed="false"></button></div>
+<p class="src">Etapas da compra: McKinsey, 2025, 749 entrevistas em França, Alemanha e Reino Unido. Estados Unidos: Retail Dive. Ambos em Consumer Trends 2027, Statista. Natal: Holiday season shopping trends 2026, 3.147 entrevistas. Brasil: Statista Consumer Insights, novembro de 2026, 1.296 entrevistas.</p>
+</div></div></section>
+
+<!-- 4 robô -->
+<style>
+.robo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;width:100%;align-items:end}
+.tar{display:grid;gap:7px;width:100%}
+.tar button{min-height:46px;padding:6px 12px;border:2px solid #000;border-radius:12px;background:none;font-weight:600;font-size:15px;line-height:1.2;text-align:left}
+.tar button[aria-pressed=true]{background:#000;color:var(--lima)}
+.pilha{display:flex;flex-direction:column-reverse;align-items:center;gap:3px;transform-origin:50% 100%;transition:transform .5s cubic-bezier(.3,1.6,.5,1);min-height:40px}
+.pilha div{width:92%;padding:4px 6px;border-radius:7px;background:var(--roxo);font-size:13px;font-weight:600;text-align:center;line-height:1.25;animation:cai .4s cubic-bezier(.4,1.5,.6,1)}
+.pilha div:nth-child(even){background:#fff;width:80%}
+@keyframes cai{from{transform:translateY(-60px);opacity:0}}
+.robo svg{width:100%;max-width:230px;height:auto;display:block;margin:0 auto}
+</style>
+<section class="campo pt lima" id="robo"><div class="in">
+<div><h2>O que você entregaria para um robô em casa?</h2><p class="como">Empilhe quantas tarefas quiser na bandeja.</p></div>
+<div class="jogo">
+<div class="robo"><div class="tar" id="tar"></div>
+<div><div class="pilha" id="pilha"></div>
+<svg viewBox="0 0 220 236" aria-hidden="true"><rect x="6" y="6" width="208" height="14" rx="7"/><path d="M30 20v52a20 20 0 0 0 20 20h20M190 20v52a20 20 0 0 1-20 20h-20" fill="none" stroke="#000" stroke-width="13"/><rect x="66" y="34" width="88" height="62" rx="24"/><rect x="78" y="48" width="64" height="32" rx="16" fill="#ece6ff"/><g id="olho"><circle cx="97" cy="64" r="7"/><circle cx="123" cy="64" r="7"/></g><path d="M70 104h80l8 66a14 14 0 0 1-14 16H76a14 14 0 0 1-14-16z" fill="#8e6cf2"/><path d="M150 104l8 66a14 14 0 0 1-14 16h-22l8-82z" fill="#6f4ddb"/><circle cx="104" cy="140" r="11" fill="#a8e61d"/><rect x="78" y="190" width="24" height="34" rx="6"/><rect x="118" y="190" width="24" height="34" rx="6"/><rect x="66" y="218" width="40" height="16" rx="8"/><rect x="114" y="218" width="40" height="16" rx="8"/></svg></div></div>
+<div class="acao pula"><button class="go" id="r-ok" disabled>Entregar ao robô</button><button class="li ver">Ver a resposta</button></div>
+</div>
+<div class="res" hidden>
+<div class="cab"><p class="veredito"></p><h3>O chão, 45% dos americanos entregam. A criança, só 9%.</h3></div>
+<div class="dados"><ul class="bar" id="r-b"></ul></div>
+<div class="bet"><p>Robôs humanoides enviados no mundo: 90 mil em 2026, <b>290 mil previstos para 2027</b> e 1,2 milhão em 2030. No Brasil, 56% adorariam controlar a casa pelo celular ou pela voz.</p><div><h4>Nossa aposta</h4><p class="ap">O robô entra pela faxina. É a confiança ganha no chão que decide se ele chega perto das pessoas.</p></div>
+<div><h4>O que fazer com isso</h4><p>Vai automatizar alguma coisa? Comece pela tarefa chata. O cuidado com gente continua sendo o seu diferencial humano.</p></div><button class="leva" aria-pressed="false"></button></div>
+<p class="src">Tarefas (8 das 9 pesquisadas): Statista Consumer Insights, setembro de 2026, Estados Unidos (28.210 entrevistas somando EUA, Alemanha e Reino Unido). Robôs: Bank of America, previsão. Os dois em Consumer Trends 2027. Brasil: Statista Consumer Insights, novembro de 2026, 1.726 entrevistas.</p>
+</div></div></section>
+
+<!-- 5 preço -->
+<style>
+.raspa{position:relative;width:min(100%,400px);aspect-ratio:8/5;border-radius:18px;overflow:hidden;background:var(--lima);color:#000;display:grid;place-content:center;text-align:center}
+.raspa b{font:800 clamp(60px,20vw,92px)/.95 Syne}
+.raspa span{font-weight:600}
+.raspa canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair;transition:opacity .5s}
+.raspa:not(.livre) canvas{pointer-events:none}
+.troca .gr{min-width:58px;font:700 22px Syne}
+</style>
+<section class="campo pt preto" id="preco"><div class="in">
+<div><h2>O preço subiu. De cada 10 americanos, quantos largaram a marca?</h2><p class="como">Escolha um número e raspe para conferir.</p></div>
+<div class="jogo">
+<div class="troca" id="p-t"><button class="gr" aria-pressed="false">2</button><button class="gr" aria-pressed="false">4</button><button class="gr" aria-pressed="false">6</button><button class="gr" aria-pressed="false">8</button></div>
+<div class="raspa" id="raspa"><b>6</b><span>em cada 10</span><canvas id="p-c" aria-hidden="true"></canvas></div>
+<div class="acao pula"><button class="li ver">Ver a resposta</button></div>
+</div>
+<div class="res" hidden>
+<div class="cab"><p class="veredito"></p><h3>6 em 10 pararam de comprar da marca. 53% foram para o genérico.</h3></div>
+<div class="dados"><ul class="bar">
+<li class="hi" style="--v:73">Brasileiros que procuram oferta quando compram<b>73%</b></li>
+<li style="--v:61">Brasileiros que escolhem comida pela alta qualidade<b>61%</b></li>
+<li style="--v:50">Brasileiros que escolhem comida pelo preço baixo<b>50%</b></li>
+</ul></div>
+<div class="bet"><div><h4>Nossa aposta</h4><p class="ap">Fidelidade dura até a próxima etiqueta. No Brasil a régua é dupla: a pessoa caça oferta e não abre mão de qualidade.</p></div>
+<div><h4>O que fazer com isso</h4><p>Proteja o preço de entrada antes de lançar a linha premium. Quem sai pela porta do preço custa caro para voltar.</p></div><button class="leva" aria-pressed="false"></button></div>
+<p class="src">Estados Unidos: DOSS e SurveyMonkey, maio de 2026, 1.010 entrevistas, em Consumer Trends 2027, Statista. Brasil: Statista Consumer Insights, novembro de 2026, 1.297 entrevistas (432 na pergunta sobre comida).</p>
+</div></div></section>
+
+<!-- 6 revenda -->
+<style>
+.monte{position:relative;width:min(100%,300px);aspect-ratio:4/5;justify-self:center;margin-block:4px}
+.peca{position:absolute;inset:0;border-radius:22px;background:#000;color:#fff;display:grid;grid-template-rows:1fr auto;padding:18px;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab;transition:transform .35s,opacity .35s}
+.peca.pega{transition:none}.peca:nth-of-type(even){background:#2b2149}
+.peca svg{width:100%;height:100%;pointer-events:none}
+.peca p{font:700 22px/1.1 Syne;text-align:center}
+.vazio{position:absolute;inset:0;border:3px dashed #000;border-radius:22px;display:grid;place-content:center;text-align:center;padding:20px;font-weight:600}
+.vazio b{font:800 84px/1 Syne}
+</style>
+<section class="campo pt lilas" id="revenda"><div class="in">
+<div><h2>O que sai do seu guarda roupa em 2027?</h2><p class="como">Deslize para a direita o que você venderia. Para a esquerda, o que fica.</p></div>
+<div class="jogo">
+<div class="monte" id="monte"><div class="vazio"><b id="v-n">0</b><span>peças para vender</span></div></div>
+<div class="acao pula" style="justify-self:center"><button class="go" id="v-f" style="background:none;color:#000;box-shadow:inset 0 0 0 2px #000">Fica</button><button class="go" id="v-v">Vendo</button></div>
+<div class="acao pula" style="justify-self:center"><button class="li ver">Ver a resposta</button></div>
+</div>
+<div class="res" hidden>
+<div class="cab"><p class="veredito"></p><h3>60% dos americanos já pensam na revenda antes de comprar uma roupa.</h3></div>
+<div class="dados"><ul class="bar">
+<li style="--v:76.4">Mercado mundial de usados online em 2026<b>US$ 289 bi</b></li>
+<li class="hi" style="--v:82.8">Previsão para 2027<b>US$ 313 bi</b></li>
+<li style="--v:100">Previsão para 2030<b>US$ 378 bi</b></li>
+</ul><p>Na Europa, o direito ao conserto vale desde julho de 2026 e uma plataforma de reparo está prevista para 2027. No Brasil, 17% admitem comprar roupa que nunca usam.</p></div>
+<div class="bet"><div><h4>Nossa aposta</h4><p class="ap">A peça passa a ser julgada duas vezes: quando entra no armário e quando sai. O que não revende começa a parecer caro.</p></div>
+<div><h4>O que fazer com isso</h4><p>Coloque durabilidade e valor de revenda na página do produto. Se fizer sentido, compre de volta o que você mesmo vendeu.</p></div><button class="leva" aria-pressed="false"></button></div>
+<p class="src">Revenda: ThredUp, Estados Unidos, 2026, 3.268 entrevistas. Mercado: Statista Market Insights, previsão. Ambos em Consumer Trends 2027. Brasil: Statista Consumer Insights, novembro de 2026, 1.294 entrevistas.</p>
+</div></div></section>
+
+<!-- 7 corpo -->
+<style>
+#traco{width:100%;height:270px;display:block;background:#0000001a;border-radius:18px;touch-action:none;cursor:crosshair}
+#traco text{font:600 14px "Instrument Sans",sans-serif}
+</style>
+<section class="campo pt roxo" id="corpo"><div class="in">
+<div><h2>Mais ou menos brasileiros tentam comer de forma saudável?</h2><p class="como">Em 2022 eram 69%. Desenhe com o dedo o caminho até 2026.</p></div>
+<div class="jogo" style="justify-items:stretch">
+<svg id="traco" role="img" aria-label="Gráfico para desenhar a linha de 2022 a 2026"></svg>
+<div class="acao pula"><button class="go" id="d-ok" disabled>Conferir</button><div class="troca" id="d-t"><button data-e="78">Subiu</button><button data-e="60">Caiu</button></div><button class="li ver">Ver a resposta</button></div>
+</div>
+<div class="res" hidden>
+<div class="cab"><p class="veredito"></p><h3>Caiu de 69% para 62%. E 63% dizem que gostariam de fazer mais pela saúde.</h3></div>
+<div class="dados"><ul class="bar">
+<li style="--v:59.3">Mercado mundial de remédios GLP‑1 em 2025<b>US$ 80 bi</b></li>
+<li class="hi" style="--v:100">Previsão para 2030<b>US$ 135 bi</b></li>
+<li style="--v:74">Americanos que consomem shakes de proteína ou refeições prontas para beber<b>74%</b></li>
+</ul><p>O Brasil tinha 16,6 milhões de adultos com diabetes em 2024. A projeção para 2050 é de 24 milhões.</p></div>
+<div class="bet"><div><h4>Nossa aposta</h4><p class="ap">A vontade de saúde continua alta, o esforço diário cai. Remédio, proteína e praticidade disputam o espaço entre os dois.</p></div>
+<div><h4>O que fazer com isso</h4><p>Facilite a rotina em vez de cobrar disciplina. E deixe a promessa médica para quem pode fazer.</p></div><button class="leva" aria-pressed="false"></button></div>
+<p class="src">Brasil: Statista Consumer Insights, do 1º trimestre de 2022 ao 3º de 2026, 1.297 entrevistas (1.724 na pergunta sobre saúde). GLP‑1: Roland Berger e outros, em Diabetes, Statista. Diabetes: International Diabetes Federation, 20 a 79 anos. Proteína: Consumer Trends 2027, 1.246 entrevistas.</p>
+</div></div></section>
+
+<!-- 8 mente -->
+<style>
+#ar{position:relative;width:min(76vw,300px);aspect-ratio:1;border:0;border-radius:50%;background:#2a2340;color:#fff;justify-self:center;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;display:grid;place-items:center;font:700 22px Syne;isolation:isolate}
+#ar::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--roxo);transform:scale(.34);transition:transform 1s ease-out;z-index:-1}
+#ar.in4::before{transform:scale(1);transition:transform 4s ease-in-out}
+#ar.out4::before{transform:scale(.34);transition:transform 4s ease-in-out}
+</style>
+<section class="campo pt preto" id="mente"><div class="in">
+<div><h2>Aqui não tem palpite. Tem uma respiração.</h2><p class="como">Segure o círculo e respire junto, uma vez.</p></div>
+<div class="jogo">
+<button id="ar"><span id="ar-t">Segure</span></button>
+<div class="acao pula" style="justify-self:center"><button class="li ver">Ver sem respirar</button></div>
+</div>
+<div class="res" hidden>
+<div class="cab"><h3>Saúde mental lidera a lista de problemas de saúde no mundo: 48% citam. O câncer vem depois, com 40%.</h3></div>
+<div class="dados"><ul class="bar">
+<li class="hi" style="--v:22">Brasileiros que dizem viver com uma condição de saúde mental<b>22%</b></li>
+<li style="--v:36">Citam como barreira para buscar ajuda achar que o caso não é grave<b>36%</b></li>
+<li style="--v:33">Citam o custo<b>33%</b></li>
+</ul></div>
+<div class="bet"><div><h4>Nossa aposta</h4><p class="ap">Bem estar vira conversa adulta: acesso, tempo e dinheiro. Vela perfumada não responde a nenhum dos três.</p></div>
+<div><h4>O que fazer com isso</h4><p>Dê tempo, reduza o ruído, indique ajuda profissional. Marca não faz terapia, mas pode parar de atrapalhar.</p></div>
+<p>Se você quiser conversar com alguém, o CVV atende de graça, 24 horas, no telefone 188.</p><button class="leva" aria-pressed="false"></button></div>
+<p class="src">Mundo: Ipsos, julho e agosto de 2026, 22.528 entrevistas em 32 países. Barreiras: AXA Mind Health Report 2026, 19.000 entrevistas em 18 países. Brasil: Statista Consumer Insights, novembro de 2026, 863 entrevistas, condição declarada pela própria pessoa.</p>
+</div></div></section>
+
+<!-- 9 posse -->
+<style>
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%;max-width:520px}
+.duo button{border:3px solid #000;border-radius:22px;background:none;padding:18px 10px 16px;display:grid;gap:12px;justify-items:center;font:700 19px/1.15 Syne}
+.duo svg{width:min(100%,150px);height:auto}
+.duo button[aria-pressed=true]{background:#000;color:var(--lima)}
+.duo button[aria-pressed=true] .cd{animation:gira 1.4s linear infinite}
+.cd{transform-box:fill-box;transform-origin:center}
+@keyframes gira{to{transform:rotate(360deg)}}
+</style>
+<section class="campo pt lima" id="posse"><div class="in">
+<div><h2>Quem joga em console prefere o jogo como?</h2><p class="como">Toque em um.</p></div>
+<div class="jogo">
+<div class="duo" id="duo"><button data-e="disco" aria-pressed="false"><svg viewBox="0 0 150 150" aria-hidden="true"><g class="cd"><circle cx="75" cy="75" r="72" fill="#8e6cf2"/><path d="M75 75 24 24A72 72 0 0 1 75 3z" fill="#ece6ff"/><path d="M75 75l51 51a72 72 0 0 1-51 21z" fill="#6f4ddb"/><circle cx="75" cy="75" r="26" fill="#ece6ff"/><circle cx="75" cy="75" r="11" fill="#000"/></g></svg>No disco</button>
+<button data-e="download" aria-pressed="false"><svg viewBox="0 0 150 150" aria-hidden="true"><path d="M40 104a30 30 0 0 1-4-60 42 42 0 0 1 80-6 33 33 0 0 1-4 66z" fill="#8e6cf2"/><path d="M75 62v66M50 104l25 26 25-26" fill="none" stroke="#ece6ff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg>No download</button></div>
+<div class="acao pula"><button class="li ver">Ver a resposta</button></div>
+</div>
+<div class="res" hidden>
+<div class="cab"><p class="veredito"></p><h3>51% preferem o disco. Mas 80% dos jogos de PlayStation já são vendidos em digital.</h3></div>
+<div class="dados"><ul class="bar">
+<li class="hi" style="--v:51">Preferem a cópia física (EUA, console)<b>51%</b></li>
+<li style="--v:32">Preferem a cópia digital (EUA, console)<b>32%</b></li>
+<li style="--v:80">Jogos de PlayStation vendidos em digital em 2025 (eram 13% em 2013)<b>80%</b></li>
+</ul><p>A Sony anunciou o fim da produção de discos para o começo de 2028. GTA 6 saiu só em digital e faturou US$ 3,79 bilhões no primeiro dia.</p></div>
+<div class="bet"><div><h4>Nossa aposta</h4><p class="ap">Quando tudo vira acesso, ter de verdade vira luxo. A pergunta de 2027 é o que sobra na mão quando a assinatura acaba.</p></div>
+<div><h4>O que fazer com isso</h4><p>Curso, ingresso, streaming ou jogo: diga com clareza o que a pessoa leva para sempre. Se der, entregue algo que ela possa guardar.</p></div><button class="leva" aria-pressed="false"></button></div>
+<p class="src">Preferência: YouGov, Estados Unidos, 2026, 1.500 entrevistas. Vendas: Ampere Analysis. GTA 6: Sensor Tower e outros. Todos em Video gaming trends 2026, Statista.</p>
+</div></div></section>
+
+<!-- 10 idade -->
+<style>
+.fone{width:min(100%,340px);border:9px solid #000;border-radius:38px;background:#fff;padding:18px 16px 16px;display:grid;gap:14px;justify-self:center}
+.apps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.apps div{aspect-ratio:1;border-radius:18px;background:var(--roxo);display:grid;place-content:center;justify-items:center;gap:4px;font-size:13px;font-weight:700;text-align:center;line-height:1.15;transition:background .3s,color .3s}
+.apps svg{width:24px;height:24px;display:none}
+.apps .x{background:#000;color:#fff}.apps .x .ca{display:block}
+.apps .l{background:var(--lima)}.apps .l .el{display:block}
+#a-m{font-weight:600;min-height:3em;line-height:1.4}
+</style>
+<section class="campo pt lilas" id="idade"><div class="in">
+<div><h2>Quantos anos você precisa ter para entrar?</h2><p class="como">Mude a idade e o país e veja o celular de 2027.</p></div>
+<div class="jogo">
+<div class="troca" id="a-t"><button data-p="uk" aria-pressed="true">Reino Unido</button><button data-p="br" aria-pressed="false">Brasil</button></div>
+<div class="fone"><div class="apps" id="apps"></div><p id="a-m"></p></div>
+<div class="pal"><span class="num" id="a-n">18</span><input type="range" id="a-r" min="10" max="20" value="18" aria-label="Idade"></div>
+<div class="acao pula"><button class="go" id="a-ok">Entendi, mostra o contexto</button></div>
+</div>
+<div class="res" hidden>
+<div class="cab"><h3>A internet ganhou portaria, e o corte é aos 16 anos.</h3></div>
+<div class="dados"><ul class="linha">
+<li><b>Austrália</b>Rede social vetada para menores de 16 desde dezembro de 2025.</li>
+<li><b>Brasil</b>O ECA Digital vale desde março de 2026: menores de 16 só com a conta ligada à de um responsável. A fase prioritária de fiscalização começa em janeiro de 2027.</li>
+<li><b>Reino Unido</b>Veto a redes sociais para menores de 16 previsto para a primavera europeia de 2027. Na Inglaterra, energético com muita cafeína também fica proibido em abril.</li>
+<li><b>França</b>A lei foi aprovada e derrubada pelo Conselho Constitucional em agosto de 2026.</li>
+</ul></div>
+<div class="bet"><div><h4>Nossa aposta</h4><p class="ap">Falar com adolescente em 2027 passa pela família e pela prova de idade. O alcance fácil acabou, a permissão virou mídia.</p></div>
+<div><h4>O que fazer com isso</h4><p>Revise agora toda campanha, creator e promoção que dependa de menores de 16. Converse também com quem autoriza.</p></div><button class="leva" aria-pressed="false"></button></div>
+<p class="src">Reino Unido, Austrália e França: 2026 in numbers e Consumer Trends 2027, Statista. Brasil: Lei 15.211/2025, <a href="https://agenciagov.ebc.com.br/noticias/202608/eca-digital-conheca-as-regras-de-protecao-de-criancas-e-adolescentes-no-ambiente-online">Agência Gov</a>; cronograma da ANPD, segundo a <a href="https://analise.com/opiniao/23494">Análise</a>.</p>
+</div></div></section>
+<style>.linha{display:grid;gap:14px}.linha li{border-top:2px solid var(--fg);padding-top:10px}.linha b{display:block;font:700 20px/1.2 Syne}.src a{color:inherit}</style>
+
+<style>
+.ret{display:grid;gap:32px}
+.ret h2,.age h2,.fim h2{font-size:clamp(32px,8vw,56px)}
+.poster{background:var(--lima);color:#000;--fg:#000;--bg:var(--lima);border-radius:26px;padding:26px 22px;display:grid;gap:20px;width:100%;max-width:440px}
+.poster .g{display:flex;align-items:end;gap:14px}.poster .g b{font:800 104px/.78 Syne;flex:none}.poster .g span{font-weight:600;line-height:1.25}
+.poster ul{display:grid;gap:10px}.poster li{border-top:2px solid #000;padding-top:9px;font-size:17px;line-height:1.35}
+.poster small{font-size:14px;font-weight:600}
+.lev{display:grid;gap:12px;margin-top:14px}.lev li{display:grid;gap:2px;border-top:2px solid #fff5;padding-top:10px}.lev b{font:700 20px/1.2 Syne}
+@media(min-width:900px){.ret{grid-template-columns:440px 1fr;gap:32px 64px}.ret>h2{grid-column:1/-1}}
+</style>
+<section class="campo preto" id="retrato"><div class="in ret">
+<h2>Seu retrato de 2027</h2>
+<div class="poster"><div class="g"><b id="q-n">0</b><span id="q-s"></span></div><ul id="q-l"></ul><small>inconvencional.com.br</small></div>
+<div><h3 style="font-size:26px">O que você leva para 2027</h3><ul class="lev" id="lev"></ul><div class="acao" style="margin-top:22px"><button class="go" id="copia">Copiar meu retrato</button><button class="li" id="zera">Jogar de novo</button></div><p id="c-m" role="status" style="margin-top:8px;min-height:1.5em"></p></div>
+</div></section>
+
+<style>
+.age .in{display:grid;gap:28px}
+.dat{display:grid;gap:0}
+.dat li{display:grid;grid-template-columns:minmax(96px,1fr) 2.4fr;gap:14px;border-top:3px solid #000;padding:16px 0;align-items:baseline}
+.dat b{font:700 clamp(18px,4.6vw,30px)/1.05 Syne}
+.dat span{font-size:17px;line-height:1.4}
+</style>
+<section class="campo roxo age" id="agenda"><div class="in">
+<h2>Já tem data marcada</h2>
+<ul class="dat">
+<li><b>Janeiro</b><span>Começa no Brasil a fase prioritária de fiscalização da verificação de idade do ECA Digital.</span></li>
+<li><b>Até fevereiro</b><span>El Niño previsto como excepcionalmente forte, com risco maior de enchente em alguns lugares e de seca ou calor extremo em outros.</span></li>
+<li><b>Abril</b><span>A Inglaterra proíbe a venda de energéticos com mais de 150 mg de cafeína por litro para menores de 16.</span></li>
+<li><b>Primavera europeia</b><span>Entra em vigor o veto britânico às redes sociais para menores de 16, segundo a previsão do governo.</span></li>
+<li><b>Durante o ano</b><span>Artemis III testa o acoplamento com um módulo lunar em órbita da Terra. GTA 6 deve chegar ao PC. A União Europeia planeja lançar sua plataforma de reparo.</span></li>
+</ul>
+</div></section>
+
+<style>
+.fim .in{display:grid;gap:36px}
+.fim .ct{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:20px}
+.fim a.go{display:inline-grid;place-items:center;text-decoration:none}
+.fim details{border-top:2px solid #0004;padding-top:12px}.fim summary{min-height:44px;font-weight:700;cursor:pointer;display:flex;align-items:center}
+.fim details p,.fim details li{max-width:70ch;margin-top:8px;font-size:15px}
+.fim footer{font-size:14px}
+</style>
+<section class="campo lima fim" id="contato"><div class="in">
+<div><h2>E na sua marca, quais desses dez pontos mudam o plano?</h2><p style="font-size:18px;max-width:48ch;margin-top:14px">A Inconvencional cruza dado, comportamento e cultura para responder isso com você.</p>
+<div class="ct"><a class="go" href="https://www.inconvencional.com.br">Conhecer a Inconvencional</a><a class="li" style="color:inherit;display:inline-flex;align-items:center" href="mailto:contato@inconvencional.com.br">contato@inconvencional.com.br</a></div></div>
+<details><summary>Como lemos os dados</summary>
+<p>Os sete estudos são da Statista: Consumers in Brazil (nov. 2026), Consumer Trends 2027, 2026 in numbers, Holiday season shopping trends 2026, Video gaming trends 2026, Diabetes e Depression: a complex but common mental disorder. As regras brasileiras de idade vieram de fontes públicas, citadas no ponto.</p>
+<p>Os números do Brasil representam a população conectada de 18 a 64 anos, com 71% morando em grandes centros urbanos. Não são um retrato do país inteiro.</p>
+<p>Quando o dado é de outro país, dizemos qual. "Nossa aposta" e "O que fazer com isso" são leitura da Inconvencional, não conclusão dos estudos.</p>
+<p>Nos palpites em porcentagem, contamos como acerto uma diferença de até 10 pontos.</p>
+</details>
+<footer>Inconvencional, São Paulo, dezembro de 2026</footer>
+</div></section>
+
+<style>
+#menu{border:0;padding:0;width:100%;max-width:560px;max-height:100dvh;height:100dvh;margin:0 0 0 auto;background:#000;color:#fff;--fg:#fff;--bg:#000}
+#menu::backdrop{background:#0009}
+#menu .cx{padding:10px 24px 32px}
+#menu a{display:grid;grid-template-columns:18px 1fr;gap:14px;align-items:center;min-height:52px;color:#fff;text-decoration:none;font:700 21px/1.15 Syne;border-top:1px solid #fff3}
+#menu a i{width:14px;height:14px;border-radius:50%;border:2px solid #fff}#menu a.ok i{background:var(--lima);border-color:var(--lima)}
+</style>
+<dialog id="menu" aria-label="Índice"><div class="cx"><div class="acao" style="justify-content:space-between"><button class="li" id="todas">Abrir todas as respostas</button><button class="li" id="fecha">Fechar</button></div><nav id="nav"></nav></div></dialog>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)];
+const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const pts=[['bolso','Vida boa, país nem tanto'],['ia','A cara do Brasil para a IA'],['carrinho','A IA no carrinho'],['robo','O robô na faxina'],['preco','O preço da fidelidade'],['revenda','A roupa que volta'],['corpo','Saúde sem esforço'],['mente','A cabeça em primeiro'],['posse','Ter virou luxo'],['idade','A portaria da internet']];
+const K='inc2027';let S={a:{},l:[],v:0};
+try{const x=JSON.parse(localStorage.getItem(K));if(x&&x.a&&Array.isArray(x.l))S=x}catch(e){}
+const guarda=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const abertos=new Set();
+
+/* índice e progresso */
+$('#seg').innerHTML=pts.map(()=>'<i></i>').join('');
+$('#nav').innerHTML=pts.concat([['retrato','Seu retrato'],['agenda','Já tem data marcada'],['contato','Fale com a gente']]).map(([i,t])=>`<a href="#${i}" data-i="${i}"><i></i>${t}</a>`).join('');
+const menu=$('#menu');
+$('#abre').onclick=()=>menu.showModal();$('#fecha').onclick=()=>menu.close();
+menu.onclick=e=>{if(e.target===menu||e.target.closest('a'))menu.close()};
+const prog=()=>{pts.forEach(([i],n)=>{const o=abertos.has(i);$('#seg').children[n].classList.toggle('ok',o);$(`#nav [data-i=${i}]`).classList.toggle('ok',o)});$('#conta').textContent=abertos.size+' de 10'};
+
+/* abrir resposta: r = resposta da pessoa, ou null se só quis ler */
+const P={};
+const abre=(id,r,mudo)=>{const s=$('#'+id),b=s.querySelector('.res');if(abertos.has(id))return;
+ abertos.add(id);s.classList.add('open');b.hidden=false;S.a[id]=r===undefined?null:r;guarda();
+ const t=P[id].mostra(S.a[id]),v=b.querySelector('.veredito');if(v){v.textContent=t||'';v.hidden=!t}
+ prog();retrato();
+ if(!mudo)setTimeout(()=>{if(b.getBoundingClientRect().top>innerHeight*.72)b.scrollIntoView({behavior:calmo?'auto':'smooth',block:'center'})},650)};
+$$('.pt .ver').forEach(b=>b.onclick=()=>abre(b.closest('section').id,null));
+const todas=()=>{pts.forEach(([i])=>abre(i,null,1));menu.close();vira();$('#bolso').scrollIntoView()};
+$('#todas').onclick=$('#todas0').onclick=todas;
+const troca=(cx,f)=>cx.onclick=e=>{const b=e.target.closest('button');if(!b)return;$$('button',cx).forEach(x=>x.setAttribute('aria-pressed',x===b));f(b)};
+const perto=(r,c)=>r===null?'':Math.abs(r-c)<=10?`Você disse ${r}. Chegou perto.`:`Você disse ${r}. ${r<c?'Subestimou':'Superestimou'} em ${Math.abs(r-c)} pontos.`;
+const faixa=(r,f)=>{const g=()=>{r.style.setProperty('--p',(r.value-r.min)/(r.max-r.min)*100+'%');f(+r.value)};r.addEventListener('input',g);g()};
+
+/* capa */
+const roda=$('#roda'),rd=roda.firstElementChild;
+const vira=()=>{$('#ano').classList.add('virou');rd.style.transform='';S.v=1;guarda();$('#virar').textContent='Começar'};
+let y0=null,mv=0;
+roda.onpointerdown=e=>{if(S.v)return;y0=e.clientY;mv=0;roda.setPointerCapture(e.pointerId);roda.classList.add('pega')};
+roda.onpointermove=e=>{if(y0===null)return;mv=y0-e.clientY;const h=roda.offsetHeight;rd.style.transform=`translateY(${-Math.max(0,Math.min(h,h*.42+mv))}px)`};
+roda.onpointerup=roda.onpointercancel=()=>{if(y0===null)return;y0=null;roda.classList.remove('pega');if(mv>20||Math.abs(mv)<5)vira();else rd.style.transform=''};
+roda.onclick=()=>{if(!S.v)vira()};
+$('#virar').onclick=()=>{const w=S.v?0:900;vira();setTimeout(()=>$('#bolso').scrollIntoView({behavior:calmo?'auto':'smooth'}),calmo?0:w)};
+
+/* 1 bolso */
+const cem=$('#cem');cem.innerHTML='<i></i>'.repeat(100);
+const pinta=n=>$$('i',cem).forEach((d,i)=>d.classList.toggle('on',i<n));
+const bR=v=>{if(abertos.has('bolso'))return;$('#b-n').textContent=v;pinta(v)};faixa($('#b-r'),bR);
+$('#b-ok').onclick=()=>abre('bolso',+$('#b-r').value);
+const bv=v=>{pinta(v);$('#b-n').textContent=v};
+troca($('#b-t'),b=>bv(+b.dataset.v));
+P.bolso={mostra(r){cem.classList.add('real');bv(49);$('#b-r').hidden=true;$('#b-t').hidden=false;return perto(r,49)}};
+
+/* 2 ia */
+const cara=v=>{const t=v/100,k=(t-.5)*2,s=k*46,bv2=k<0?-k:0;
+ $('#c-b').setAttribute('d',`M92 ${208-s*.45}Q150 ${208+s*1.25} 208 ${208-s*.45}`);
+ $('#c-s1').setAttribute('d',`M78 ${84-k*8-bv2*6}L128 ${84-k*8+bv2*24}`);$('#c-s2').setAttribute('d',`M222 ${84-k*8-bv2*6}L172 ${84-k*8+bv2*24}`);
+ ['#c-e','#c-d'].forEach(q=>$(q).setAttribute('ry',24-bv2*9));$('#c-f').setAttribute('fill',v>=60?'#a8e61d':v>=35?'#8e6cf2':'#ece6ff')};
+let cv=40,cf=0;const animaCara=a=>{cancelAnimationFrame(cf);if(calmo){cv=a;return cara(a)}const p=()=>{cv+=(a-cv)*.14;if(Math.abs(a-cv)<.4)cv=a;cara(cv);if(cv!==a)cf=requestAnimationFrame(p)};p()};
+faixa($('#i-r'),v=>{$('#i-n').textContent=v;cv=v;cara(v)});
+$('#i-ok').onclick=()=>abre('ia',+$('#i-r').value);
+troca($('#i-t'),b=>{const br=b.dataset.v==='75';animaCara(+b.dataset.v);$('#i-br').hidden=!br;$('#i-us').hidden=br});
+P.ia={mostra(r){animaCara(75);$('#i-r').closest('.pal').hidden=true;$('#i-t').hidden=false;return perto(r,75)}};
+
+/* 3 carrinho */
+const et=[['Aprender sobre o produto',55,'aprender sobre o produto'],['Descobrir novidades',46,'descobrir novidades'],['Comparar opções',63,'comparar opções'],['Montar o carrinho',33,'montar o carrinho'],['Resolver problema depois da compra',39,'resolver problemas depois da compra'],['Comprar de novo',21,'comprar de novo']];
+$('#esc').innerHTML=et.map(([t,v])=>`<button style="--v:${v}"><span>${t}<small>Você para aqui</small></span><b>${v}%</b></button>`).join('');
+const eb=$$('#esc button');let ke=null;
+const marca=n=>{ke=n;eb.forEach((x,i)=>{x.classList.toggle('on',i<=n);x.classList.toggle('fim',i===n)})};
+eb.forEach((b,i)=>b.onclick=()=>{if(abertos.has('carrinho'))return;marca(i);$('#k-ok').disabled=false});
+$('#k-ok').onclick=()=>abre('carrinho',ke);
+P.carrinho={mostra(r){if(r===null){marca(-1);return ''}marca(r);return `Você vai até "${et[r][2]}". ${et[r][1]}% dos europeus já usaram IA nessa etapa.`}};
+
+/* 4 robô */
+const tf=[['Aspirar o chão',45],['Lavar roupa',36],['Regar plantas',31],['Cuidar da louça',28],['Fazer comida simples',20],['Alimentar o pet',20],['Ajudar um idoso',15],['Cuidar de criança',9]];
+let ts=[];
+$('#tar').innerHTML=tf.map(([t],i)=>`<button data-i="${i}" aria-pressed="false">${t}</button>`).join('');
+const empilha=()=>{const p=$('#pilha');[...p.children].forEach(d=>ts.includes(+d.dataset.i)||d.remove());ts.forEach(i=>{if(!p.querySelector(`[data-i="${i}"]`)){const d=document.createElement('div');d.dataset.i=i;d.textContent=tf[i][0];p.append(d)}});
+ p.style.transform=`rotate(${(ts.length%2?1:-1)*Math.max(0,ts.length-2)*.9}deg)`;$('#olho').setAttribute('transform',`translate(0 ${-Math.min(6,ts.length)})`);
+ $$('#tar button').forEach((b,i)=>b.setAttribute('aria-pressed',ts.includes(i)));$('#r-ok').disabled=!ts.length};
+$('#tar').onclick=e=>{const b=e.target.closest('button');if(!b||abertos.has('robo'))return;const i=+b.dataset.i;ts=ts.includes(i)?ts.filter(x=>x!==i):[...ts,i];empilha()};
+$('#r-ok').onclick=()=>abre('robo',ts);
+P.robo={mostra(r){ts=r||[];empilha();$('#r-b').innerHTML=tf.map(([t,v],i)=>`<li class="${ts.includes(i)?'hi':''}" style="--v:${v}">${t}${ts.includes(i)?' (você também)':''}<b>${v}%</b></li>`).join('');return r&&r.length?`Você entregou ${r.length} de 8 tarefas.`:''}};
+
+/* 5 preço */
+const cx=$('#raspa'),cn=$('#p-c');let g,pe=null,ult=null,cont=0;
+const tinta=()=>{if(abertos.has('preco'))return;const w=cx.clientWidth,h=cx.clientHeight,d=Math.min(2,devicePixelRatio||1);if(!w)return;cn.width=w*d;cn.height=h*d;g=cn.getContext('2d');g.scale(d,d);g.fillStyle='#8e6cf2';g.fillRect(0,0,w,h);
+ g.fillStyle='#7c58e6';for(let i=-h;i<w;i+=34){g.beginPath();g.moveTo(i,h);g.lineTo(i+h,0);g.lineTo(i+h+17,0);g.lineTo(i+17,h);g.fill()}
+ g.fillStyle='#000';g.textAlign='center';g.font='700 24px Syne,sans-serif';g.fillText(pe===null?'Escolha um número':'Raspe aqui',w/2,h/2+8)};
+troca($('#p-t'),b=>{if(abertos.has('preco'))return;pe=+b.textContent;cx.classList.add('livre');tinta()});
+const pos=e=>{const r=cn.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+cn.onpointerdown=e=>{ult=pos(e);cn.setPointerCapture(e.pointerId)};
+cn.onpointermove=e=>{if(!ult)return;const p=pos(e);g.globalCompositeOperation='destination-out';g.lineWidth=46;g.lineCap='round';g.beginPath();g.moveTo(...ult);g.lineTo(...p);g.stroke();ult=p;
+ if(++cont%8===0){const D=g.getImageData(0,0,cn.width,cn.height).data;let z=0,n=0;for(let i=3;i<D.length;i+=1600){n++;if(D[i]<40)z++}if(z/n>.42){ult=null;abre('preco',pe)}}};
+cn.onpointerup=cn.onpointercancel=()=>ult=null;
+new ResizeObserver(tinta).observe(cx);document.fonts?.ready.then(tinta);
+P.preco={mostra(r){cn.style.opacity=0;cn.style.pointerEvents='none';$$('#p-t button').forEach(b=>{b.disabled=true;b.setAttribute('aria-pressed',+b.textContent===r)});return r===null?'':r===6?'Você disse 6. Na mosca.':`Você disse ${r}. São 6.`}};
+
+/* 6 revenda */
+const pc=[['Jaqueta jeans','<path d="M62 40 88 26h24l26 14 34 26-14 78-20-6v52H62v-52l-20 6-14-78z" fill="#8e6cf2"/><path d="M100 40v150M62 138V96M138 138V96" stroke="#000" stroke-width="5"/><path d="M88 26l12 20 12-20z" fill="#ece6ff"/><path d="M72 78h20v20H72zM108 78h20v20h-20z" fill="#6f4ddb"/>'],
+['Tênis de corrida','<path d="M24 118c20 4 34-12 40-34l26-6c10 26 34 40 66 44 18 3 24 12 24 26H24z" fill="#a8e61d"/><path d="M20 148h162v10a12 12 0 0 1-12 12H32a12 12 0 0 1-12-12z" fill="#ece6ff"/><path d="M84 96l18-10M96 108l18-12M110 118l16-12" stroke="#000" stroke-width="6" stroke-linecap="round"/>'],
+['Vestido de festa','<path d="M78 24v30l-10 34 14 12-42 96h120l-42-96 14-12-10-34V24h-6l-16 26-16-26z" fill="#8e6cf2"/><path d="M82 100h36l42 96h-46z" fill="#6f4ddb"/><path d="M80 94h40v10H80z" fill="#a8e61d"/>'],
+['Bolsa de couro','<path d="M66 84c0-60 68-60 68 0" fill="none" stroke="#ece6ff" stroke-width="10"/><path d="M36 80h128l12 104a10 10 0 0 1-10 12H34a10 10 0 0 1-10-12z" fill="#a8e61d"/><path d="M36 80h128l4 34c-40 26-96 26-136 0z" fill="#86bb12"/><rect x="90" y="118" width="20" height="24" rx="5"/>']];
+let vi=0,vn=0;const mt=$('#monte');
+pc.slice().reverse().forEach(([t,s],i)=>{const d=document.createElement('div');d.className='peca';d.innerHTML=`<svg viewBox="0 0 200 215" aria-hidden="true">${s}</svg><p>${t}</p>`;const n=pc.length-1-i;d.style.transform=`rotate(${n*3.4}deg)`;mt.append(d)});
+const topo=()=>$$('.peca:not(.foi)',mt).pop();
+const joga=v=>{const c=topo();if(!c)return;c.classList.add('foi');c.classList.remove('pega');c.style.transform=`translateX(${v?130:-130}%) rotate(${v?22:-22}deg)`;c.style.opacity=0;c.style.pointerEvents='none';vi++;vn+=v;$('#v-n').textContent=vn;const t=topo();if(t)t.style.transform='rotate(0)';else setTimeout(()=>abre('revenda',vn),350)};
+$('#v-f').onclick=()=>joga(0);$('#v-v').onclick=()=>joga(1);
+let px=null,dx=0,pcv;
+mt.onpointerdown=e=>{pcv=topo();if(!pcv)return;px=e.clientX;dx=0;pcv.classList.add('pega');mt.setPointerCapture(e.pointerId)};
+mt.onpointermove=e=>{if(px===null)return;dx=e.clientX-px;pcv.style.transform=`translateX(${dx}px) rotate(${dx/14}deg)`};
+mt.onpointerup=mt.onpointercancel=()=>{if(px===null)return;px=null;pcv.classList.remove('pega');if(Math.abs(dx)>70)joga(dx>0?1:0);else pcv.style.transform='rotate(0)'};
+P.revenda={mostra(r){$$('.peca',mt).forEach(c=>{c.classList.add('foi');c.style.opacity=0;c.style.pointerEvents='none'});if(r===null)mt.hidden=true;else $('#v-n').textContent=r;return r===null?'':r?`Você venderia ${r} de 4 peças.`:'Você ficou com tudo.'}};
+
+/* 7 corpo */
+const sr=[69,69,69,68,68,68,68,68,67,66,66,65,64,65,65,67,67,65,62],tr=$('#traco');let ds=Array(19).fill(null);ds[0]=69;
+const des=()=>{const w=tr.clientWidth||320,h=270,X=i=>30+i*(w-78)/18,Y=v=>28+(82-v)*(h-70)/30,o=abertos.has('corpo');
+ const ln=(a,c,l,x='')=>{const p=a.map((v,i)=>v===null?null:[X(i),Y(v)]).filter(Boolean);return p.length>1?`<path d="M${p.map(q=>q.map(n=>n.toFixed(1)).join(' ')).join('L')}" fill="none" stroke="${c}" stroke-width="${l}" stroke-linecap="round" stroke-linejoin="round" ${x}/>`:''};
+ const fu=ds.reduce((m,v,i)=>v!==null?i:m,0);
+ tr.setAttribute('viewBox',`0 0 ${w} ${h}`);
+ tr.innerHTML=[60,70,80].map(v=>`<path d="M30 ${Y(v)}H${w-20}" stroke="#0003" stroke-dasharray="2 6"/><text x="${w-14}" y="${Y(v)-6}" text-anchor="end" opacity=".7">${v}%</text>`).join('')+`<text x="24" y="${h-12}">2022</text><text x="${w-14}" y="${h-12}" text-anchor="end">2026</text>`
+ +(fu===0&&!o?`<path d="M${X(1)} ${Y(69)}H${X(16)}" stroke="#000" stroke-width="3" stroke-dasharray="3 10" stroke-linecap="round"/>`:'')
+ +ln(ds,'#000',o?4:8,o?'opacity=".45" stroke-dasharray="1 9"':'')+(o?ln(sr,'#a8e61d',14)+ln(sr,'#000',5)+`<circle cx="${X(18)}" cy="${Y(62)}" r="9" fill="#a8e61d" stroke="#000" stroke-width="4"/><text x="${X(18)}" y="${Y(62)+30}" text-anchor="middle" style="font:700 20px Syne">62%</text>`:'')
+ +`<circle cx="${X(0)}" cy="${Y(69)}" r="10" fill="#a8e61d" stroke="#000" stroke-width="4"/>`+(o?'':`<text x="${X(0)-4}" y="${Y(69)-20}" style="font:700 20px Syne">69%</text>`)};
+let dd=0,li=0;
+const risca=e=>{const r=tr.getBoundingClientRect(),w=r.width,i=Math.max(1,Math.min(18,Math.round((e.clientX-r.left-30)/((w-78)/18)))),v=Math.max(53,Math.min(82,82-(e.clientY-r.top-28)*30/200));
+ const a=Math.min(li,i),b=Math.max(li,i),va=ds[li]??v;for(let k=a;k<=b;k++)if(k)ds[k]=b===a?v:va+(v-va)*Math.abs(k-li)/(b-a);li=i;des();$('#d-ok').disabled=ds[18]===null&&ds.filter(x=>x!==null).length<12};
+tr.onpointerdown=e=>{if(abertos.has('corpo'))return;dd=1;const f=ds.reduce((m,v,i)=>v!==null?i:m,0);li=f<18?f:0;tr.setPointerCapture(e.pointerId);risca(e)};
+tr.onpointermove=e=>dd&&risca(e);tr.onpointerup=tr.onpointercancel=()=>dd=0;
+const fimD=()=>ds.filter(v=>v!==null).pop();
+$('#d-t').onclick=e=>{const b=e.target.closest('button');if(!b)return;const f=+b.dataset.e;ds=ds.map((_,i)=>69+(f-69)*i/18);des();setTimeout(()=>abre('corpo',f),500)};
+$('#d-ok').onclick=()=>abre('corpo',Math.round(fimD()));
+new ResizeObserver(des).observe(tr);
+P.corpo={mostra(r){if(r===null)ds=ds.map(()=>null);else if(ds[9]===null)ds=ds.map((_,i)=>69+(r-69)*i/18);des();return r===null?'':r<67?'Você viu a queda.':r>71?'Você apostou na alta. Foi o contrário.':'Você apostou na estabilidade. Caiu.'}};
+
+/* 8 mente */
+const ar=$('#ar'),at=$('#ar-t');let tm=[];
+const solta=()=>{tm.forEach(clearTimeout);tm=[];ar.className='';if(!abertos.has('mente'))at.textContent='Segure'};
+const puxa=()=>{if(abertos.has('mente')||tm.length)return;ar.className='in4';at.textContent='Inspire';tm=[setTimeout(()=>{ar.className='out4';at.textContent='Solte o ar'},4000),setTimeout(()=>{abre('mente',1);ar.className=''},8000)]};
+ar.onpointerdown=e=>{e.preventDefault();ar.setPointerCapture(e.pointerId);puxa()};ar.onpointerup=ar.onpointercancel=solta;
+ar.onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();puxa()}};ar.onkeyup=solta;ar.oncontextmenu=e=>e.preventDefault();
+P.mente={mostra(){at.textContent='Obrigado'}};
+
+/* 9 posse */
+troca($('#duo'),b=>{if(!abertos.has('posse'))setTimeout(()=>abre('posse',b.dataset.e),700)});
+P.posse={mostra(r){$$('#duo button').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.e===r);b.disabled=true});return r===null?'':r==='disco'?'Você acertou: é o disco.':'O download fica em segundo.'}};
+
+/* 10 idade */
+const cad='<svg class="ca" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3" fill="none" stroke="currentColor" stroke-width="2.6"/><rect x="4" y="11" width="16" height="11" rx="3" fill="currentColor"/></svg><svg class="el" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6"><rect x="2" y="8" width="11" height="8" rx="4"/><rect x="11" y="8" width="11" height="8" rx="4"/></g></svg>';
+const ap=['TikTok','Instagram','Snapchat','YouTube','Mapas','Música'];let pais='uk';
+$('#apps').innerHTML=ap.map(t=>`<div>${cad}${t}</div>`).join('');
+const cel=()=>{const v=+$('#a-r').value,m=v<16;$('#a-n').textContent=v;$$('#apps div').forEach((d,i)=>d.className=i<4&&m?(pais==='uk'?'x':'l'):'');
+ $('#a-m').textContent=!m?'Com 16 ou mais, a porta das redes abre nos dois países.':pais==='uk'?'Com '+v+' anos, as redes ficam fechadas. O YouTube Kids segue liberado.':'Com '+v+' anos, a rede só abre com a conta ligada à de um responsável.'};
+faixa($('#a-r'),cel);troca($('#a-t'),b=>{pais=b.dataset.p;cel()});
+let tocou=0;$('#a-r').addEventListener('change',()=>{tocou=1});
+$('#a-ok').onclick=()=>abre('idade',tocou?+$('#a-r').value:null);
+P.idade={mostra(){}};
+
+/* levar para 2027 */
+$$('.leva').forEach(b=>{const id=b.closest('section').id,p=()=>{const o=S.l.includes(id);b.setAttribute('aria-pressed',o);b.textContent=o?'Vai comigo para 2027':'Levar para 2027'};b.p=p;p();b.onclick=()=>{S.l=S.l.includes(id)?S.l.filter(x=>x!==id):[...S.l,id];p();guarda();retrato()}});
+
+/* retrato */
+let texto='';
+function retrato(){const a=S.a,d=x=>a[x]!==undefined&&a[x]!==null,cer=[['bolso',r=>Math.abs(r-49)<=10],['ia',r=>Math.abs(r-75)<=10],['preco',r=>r===6],['corpo',r=>r<67],['posse',r=>r==='disco']],f=cer.filter(([i])=>d(i)),c=f.filter(([i,t])=>t(a[i])).length;
+ $('#q-n').textContent=c;$('#q-s').textContent=f.length?`${c===1?'palpite certo':'palpites certos'}. Você deu ${f.length} dos 5 possíveis.`:'palpites até agora. Volte e jogue: são 5 possíveis.';
+ const L=[];
+ if(d('carrinho'))L.push('Deixo a IA ir até '+et[a.carrinho][2]+'.');
+ if(d('robo')&&a.robo.length)L.push(`Entrego ${a.robo.length} ${a.robo.length===1?'tarefa':'tarefas'} de 8 para um robô.`);
+ if(d('revenda'))L.push(a.revenda?`Venderia ${a.revenda} de 4 peças do armário.`:'Não vendo nada do meu armário.');
+ if(d('posse'))L.push(a.posse==='disco'?'Quero o jogo na mão.':'Quero o jogo na nuvem.');
+ if(d('mente'))L.push('Parei para respirar.');
+ $('#q-l').innerHTML=L.map(x=>`<li>${x}</li>`).join('');
+ const nm=i=>pts.find(p=>p[0]===i)[1],oq=i=>$(`#${i} .bet .ap`).textContent;
+ $('#lev').innerHTML=S.l.length?S.l.map(i=>`<li><b>${nm(i)}</b><span>${oq(i)}</span></li>`).join(''):'<li>Toque em "Levar para 2027" nos pontos que importam para você. Eles aparecem aqui.</li>';
+ texto=['Meu retrato de 2027, pela Inconvencional','',f.length?`${c} de ${f.length} palpites certos`:'',...L,...(S.l.length?['','O que levo para 2027:',...S.l.map(i=>nm(i)+': '+oq(i))]:[]),'','inconvencional.com.br'].filter((x,i,z)=>x||z[i-1]).join('\n')}
+const cola=async(t,m)=>{try{await navigator.clipboard.writeText(t);m.textContent='Copiado.'}catch(e){m.textContent='Não deu para copiar aqui. Tire um print da tela.'}setTimeout(()=>m.textContent='',4000)};
+$('#copia').onclick=()=>cola(texto,$('#c-m'));
+$('#zera').onclick=()=>{try{localStorage.removeItem(K)}catch(e){}history.replaceState(null,'',location.pathname+location.search);scrollTo(0,0);location.reload()};
+
+if(S.v)vira();
+Object.entries({...S.a}).forEach(([i,r])=>P[i]&&abre(i,r,1));
+prog();retrato();
+}
+</script>
+</body>
+</html>
